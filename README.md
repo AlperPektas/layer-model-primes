@@ -1,5 +1,4 @@
 
-**Algebraic Generalization of Prime Gaps via Self-Balancing Primorial Filtration**  
 *Author:* Alper Pektaş (ORCID: [0009-0002-4669-3474](https://orcid.org/0009-0002-4669-3474))
 
 
