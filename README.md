@@ -2,7 +2,7 @@
 *Author:* Alper Pektaş (ORCID: [0009-0002-4669-3474](https://orcid.org/0009-0002-4669-3474))
 
 
-This repository contains the LaTeX manuscript (`paper/reviewedprime.tex`) and the standalone C verification suite (`src/verify_layer_model.c`) for the **Dual-Scale Layer Model of Prime Numbers**.
+This repository contains the LaTeX manuscript (`paper/reviewedprime.tex`)
 
 The framework decomposes prime gap dynamics into two coupled scales:
  Invariant minimum spacing between odd primes.
